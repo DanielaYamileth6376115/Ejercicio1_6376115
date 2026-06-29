@@ -1,0 +1,61 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 7\\Ejercicio01_6376115\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6458C3B8-694A-FA0F-1B8C-0B35D406642A}|Ejercicio01_6376115\\Ejercicio01_6376115.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 7\\ejercicio01_6376115\\ejercicio01_6376115\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6458C3B8-694A-FA0F-1B8C-0B35D406642A}|Ejercicio01_6376115\\Ejercicio01_6376115.csproj|solutionrelative:ejercicio01_6376115\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6458C3B8-694A-FA0F-1B8C-0B35D406642A}|Ejercicio01_6376115\\Ejercicio01_6376115.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 7\\ejercicio01_6376115\\ejercicio01_6376115\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6458C3B8-694A-FA0F-1B8C-0B35D406642A}|Ejercicio01_6376115\\Ejercicio01_6376115.csproj|solutionrelative:ejercicio01_6376115\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 7\\Ejercicio01_6376115\\Ejercicio01_6376115\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "Ejercicio01_6376115\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 7\\Ejercicio01_6376115\\Ejercicio01_6376115\\MainPage.xaml.cs",
+              "RelativeToolTip": "Ejercicio01_6376115\\MainPage.xaml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T14:08:10.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 7\\Ejercicio01_6376115\\Ejercicio01_6376115\\MainPage.xaml",
+              "RelativeDocumentMoniker": "Ejercicio01_6376115\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 7\\Ejercicio01_6376115\\Ejercicio01_6376115\\MainPage.xaml",
+              "RelativeToolTip": "Ejercicio01_6376115\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-19T14:05:43.266Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
